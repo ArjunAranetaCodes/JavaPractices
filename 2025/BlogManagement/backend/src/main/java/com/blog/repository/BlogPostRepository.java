@@ -19,3 +19,4 @@ public interface BlogPostRepository extends JpaRepository<BlogPost, Long> {
     List<BlogPost> findByFeatured(Boolean featured);
 }
 
+
